@@ -45,7 +45,7 @@ class Module:
     name: str
     bytecode: List[int]
     symbols: Dict[str, Symbol] = field(default_factory=dict)
-    relocations: List[Relocation] = field(default_factory=dict)
+    relocations: List[Relocation] = field(default_factory=list)
     exports: List[str] = field(default_factory=list)
     imports: List[str] = field(default_factory=list)
     
